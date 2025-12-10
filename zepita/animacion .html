@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        @keyframes deslizar{
+            0%{transform:translateX(0)}
+            50%{transform:translateX(380px)}
+            100%{transform:translateX(0)}
+        }
+
+        .cjdeslizante{
+            width: 200px;
+            height: 200px;
+            background: rgb(51, 172, 61);
+            font-size: 50px;
+            animation:deslizar 2s infinite ease-in-out;
+        }
+    </style>
+    <div class="contenedorr">
+        <div class="cjdeslizante">
+            zuny
+        </div>
+    </div>
+</body>
+</html>

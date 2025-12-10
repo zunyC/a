@@ -1,0 +1,27 @@
+@keyframes multiples-pasos {
+  0% {
+    transform: translateY(0) scale(1);
+    background: #38bdf8;
+  }
+
+  25% {
+    transform: translateY(-40px) scale(1.1);
+    background: #818cf8;
+  }
+
+  50% {
+    transform: translateY(0) scale(1);
+    background: #c084fc;
+  }
+
+  75% {
+    transform: translateY(40px) scale(1.1);
+    background: #f472b6;
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+    background: #38bdf8;
+  }
+}
+
